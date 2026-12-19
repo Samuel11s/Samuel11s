@@ -6,11 +6,11 @@
 
 <p align="center">
   <b>Laravel & WordPress Developer</b><br>
-  I build reliable web applications, custom plugins and API integrations — clean code, tested, easy to maintain after handoff.
+  I build reliable web applications, custom plugins and API integrations - clean code, tested, easy to maintain after handoff.
 </p>
 
 <p align="center">
-  <a href="https://www.upwork.com/freelancers/samuelbdev"><img src="https://img.shields.io/badge/Upwork-Top%20Rated%20Plus-14A800?style=flat-square&logo=upwork&logoColor=white&labelColor=black" alt="Upwork Top Rated Plus"></a>
+  <a href="https://www.upwork.com/freelancers/samuelbdev"><img src="https://img.shields.io/badge/Upwork-Top%20Rated-14A800?style=flat-square&logo=upwork&logoColor=white&labelColor=black" alt="Upwork Top Rated"></a>
   <img src="https://img.shields.io/badge/Job%20Success%20100%25-blue?style=flat-square" alt="100% Job Success">
   <a href="mailto:samuelbitingingwa@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0A1628?style=flat-square&logo=gmail&logoColor=white&labelColor=red" alt="Email"></a>
   <img src="https://img.shields.io/badge/Works%20in-English%20%7C%20Fran%C3%A7ais-1E2A44?style=flat-square" alt="English | Français">
@@ -27,7 +27,7 @@
 
 ## About
 
-I'm a PHP developer based in Kampala, Uganda, originally from Bukavu, DR Congo. As a **Top Rated Plus** freelancer on Upwork with a **100% Job Success Score**, I help businesses turn requirements into working software they can actually maintain.
+I'm a PHP developer based in Kampala, Uganda, originally from Bukavu, DR Congo. As a **Top Rated** freelancer on Upwork with a **100% Job Success Score**, I help businesses turn requirements into working software they can actually maintain.
 
 My focus is **Laravel** for custom applications and **WordPress** for the custom functionality that off-the-shelf plugins can't cover.
 
@@ -66,4 +66,4 @@ Also: Playwright · REST API design & integration
 
 Have a project in mind? Reach out on [Upwork](https://www.upwork.com/freelancers/samuelbdev) or by [email](mailto:samuelbitingingwa@gmail.com), I usually reply within a day.
 
-<p  width="100%"><sub align="left">@Sbit</sub><img src="https://github.com/Samuel11s/MyPortfolio/blob/main/assets/sbit_black_.png" width="30px" alt="Sbit logo" align="right"></p>
+<p  width="100%"><sub align="left">@Sbit&#47;&#62;</sub><img src="https://github.com/Samuel11s/MyPortfolio/blob/main/assets/sbit_black_.png" width="30px" alt="Sbit logo" align="right"></p>
